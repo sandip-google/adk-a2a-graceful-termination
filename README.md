@@ -1,6 +1,6 @@
 # Graceful A2A Session Termination Demo
 
-This repository contains a production-grade prototype built on the **Google Agent Development Kit (ADK)** and **Agent-to-Agent (A2A)** protocol. It demonstrates a robust, reusable architecture for an A2A agent to programmatically and gracefully terminate a session when a conversation reaches its natural conclusion.
+This repository contains a prototype built on the **Google Agent Development Kit (ADK)** and **Agent-to-Agent (A2A)** protocol. It demonstrates a robust, reusable architecture for an A2A agent to programmatically and gracefully terminate a session when a conversation reaches its natural conclusion.
 
 ---
 
